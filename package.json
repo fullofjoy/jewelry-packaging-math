@@ -1,0 +1,47 @@
+{
+  "name": "jewelry-packaging-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency jewelry packaging engineering math engine: 3D pouch clearance with snap (-12mm) and drawstring (-20mm) deductions, ASTM B809-95 anti-tarnish alloy/fabric risk scoring, and 50-1,000 pc DDP landed unit economics & USPS mailer weight savings.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "jewelry-packaging",
+    "ecommerce-tools",
+    "anti-tarnish",
+    "shopify",
+    "etsy-sellers",
+    "packaging-calculator",
+    "astm-b809",
+    "microfiber-pouches",
+    "velvet-pouches",
+    "ddp-pricing"
+  ],
+  "author": "Aeterna Paws Memorials LLC / Atelier Pouch <concierge@atelierpouch.com>",
+  "license": "MIT",
+  "homepage": "https://atelierpouch.com/tools/jewelry-pouch-size-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fullofjoy/jewelry-packaging-math.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fullofjoy/jewelry-packaging-math/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
